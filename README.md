@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:6D28D9,50:8B5CF6,100:06B6D4&height=260&section=header&text=Himansi%20Rajapaksha&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Crafting%20interactive%203D%20web%20experiences%20one%20commit%20at%20a%20time&descAlignY=55&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=%F0%9F%91%8B+Hi%2C+I'm+Himansi;full+Stack+Developer+Network+Wizard+SDN+BHD;React.js+%C3%97+Three.js+%C3%97+Next.js+enthusiast;I+build+things+that+move+%F0%9F%9A%80&font=Fira+Code&center=true&width=600&height=50&duration=2800&pause=900&color=06B6D4,8B5CF6,6D28D9&vCenter=true&size=23&multiline=false" />
+<img src="https://readme-typing-svg.demolab.com/?lines=%F0%9F%91%8B+Hi%2C+I'm+Himansi;Full+Stack+Developer+%40+Network+Wizard+SDN+BHD;React.js+%C3%97+Three.js+%C3%97+Next.js+enthusiast;I+build+things+that+move+%F0%9F%9A%80&font=Fira+Code&center=true&width=600&height=50&duration=2800&pause=900&color=06B6D4,8B5CF6,6D28D9&vCenter=true&size=23&multiline=false" />
 
 <br/>
 
