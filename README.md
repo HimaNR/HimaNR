@@ -8,17 +8,12 @@
 
 <br/>
 
-```js
-import { Scene } from "three";
-
-const scene = new Scene();
-
-const himansi = {
-  role:      "Associate Full Stack Developer @ Network Wizard SDN BHD",
-  focus:     ["Frontend engineering", "Interactive 3D on the web"],
-  education: "BEng (Hons) Software Engineering · Second Upper · Westminster / IIT",
-  offScreen: ["Chess team lead", "Cricket", "Elle"],
-};
+| | |
+|:--|:--|
+| **Role** | Associate Full Stack Developer @ Network Wizard SDN BHD |
+| **Focus** | Frontend engineering · Interactive 3D on the web |
+| **Education** | BEng (Hons) Software Engineering · Second Upper · University of Westminster (IIT) |
+| **Off screen** | Chess team lead · Cricket · Elle |
 
 scene.add(himansi); // rendering since 2024
 ```
